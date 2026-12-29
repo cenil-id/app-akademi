@@ -1,8 +1,7 @@
 /* Konfigurasi LMS CBT dan Ujian Online (data saja). Dibaca kit jalur /lms/.
    appAkses = peran, menu per peran, kepemilikan data, delegasi. appLms = alur belajar. profilPublik = profil ber-slug. */
 // backend: DonatJS API (dibaca api.js)
-var appApi = {"url": "https://api.cenil.id", "db": "akademi"};
-
+var appApi = {"url": "https://api.cenil.id", "db": "akademi", "publik": ["pengguna", "kursus", "materi", "unduhan"]};
 var appInfo = {
   "nama": "DonatJS Akademi",
   "organisasi": "DonatJS Akademi",
