@@ -15,7 +15,7 @@ var appInfo = {
 
 var appAkses = {
   "tb": "pengguna", "email": "email", "peran": "peran", "bawaan": "mahasiswa", "admin": "admin",
-"bebas": ["beranda/beranda", "lms/katalog", "m_unduhan/m_unduhan"],
+"bebas": ["beranda/beranda", "lms/katalog", "lms/kursus", "m_unduhan/m_unduhan"],
    "aturan": {
     "admin": {"menu": "*"},
     "dosen": {"menu": ["beranda", "dashboard", "profil", "katalog", "verifikasi", "m_kursus-m_kursus", "m_materi-m_materi", "m_soal-m_soal", "m_peserta-m_peserta", "kinerja", "pesan", "m_unduhan-m_unduhan"],
