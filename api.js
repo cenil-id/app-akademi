@@ -48,7 +48,11 @@
         }, function (e) { if (e.status !== 403) { throw e; } dataset[tb].data = []; });
     }
     function muat() {
-        if (!token()) { lupakan(); return Promise.resolve(); }
+if (!token()) {
+    lupakan();
+    return Promise.all((appApi.publik || []).map(muatTabel)).catch(function (e) { d.info(e.message); });
+}
+       
         return sso('saya', { klien: DB }).then(function (u) {
             saya = u;
             return Promise.all(Object.keys(dataset).map(muatTabel)).then(function () {
